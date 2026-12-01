@@ -16,4 +16,4 @@ Keep the package narrow. It delegates audience assignment and analysis to PostHo
 
 For behavior changes, add a test that exercises the public `runExperiment()` contract. For browser-specific behavior, test the shipped bundle in Playwright. Update the README when users need to understand a new option, boundary, or migration.
 
-By contributing, you agree that your contribution is licensed under the repository's MIT license.
+By opening a pull request, you confirm that you wrote the contribution or have the right to submit it, and you grant Nazari Ecom Solutions, trading as 99Ways, a perpetual, worldwide, royalty-free license to use, change, distribute, and relicense it under any terms, including this repository's license.

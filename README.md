@@ -275,4 +275,4 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) for contribution guidance and [SECURITY
 
 ## License
 
-[MIT](./LICENSE) © 99Ways
+© 99Ways. Free to use under the [PolyForm Shield License 1.0.0](./LICENSE): you may use, change, and share this package for any purpose except providing a product that competes with it or with a product 99Ways provides using it. Versions up to 0.2.0 were released under the MIT license.
