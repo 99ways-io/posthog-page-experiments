@@ -67,7 +67,7 @@ The default variant must be present in `variants`. An empty `control: []` keeps 
 The minified browser build is available from npm CDNs:
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/@99ways/posthog-page-experiments@0.2.0/dist/posthog-page-experiments.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@99ways/posthog-page-experiments@0.3.0/dist/posthog-page-experiments.min.js"></script>
 <script>
   window.runExperiment('pricing-page-headline', {
     isEligible: () => document.querySelector('.pricing-hero') !== null,

@@ -4,6 +4,8 @@ All notable changes to this project will be documented here. The project follows
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-03
+
 ### Added
 
 - A short form for one-element tests: `selector` names the element, and a variant can be a text that replaces its text, or `null` for no change.
@@ -19,6 +21,7 @@ All notable changes to this project will be documented here. The project follows
 ### Changed
 
 - The runner also checks `document.readyState` on a short interval while it waits for the page, so consent tools that hold back `DOMContentLoaded` listeners can no longer stall it.
+- License: from 0.3.0 the package is released under the PolyForm Shield License 1.0.0. Versions up to 0.2.0 stay under the MIT license.
 
 ## [0.2.0] - 2026-10-14
 
@@ -44,5 +47,6 @@ All notable changes to this project will be documented here. The project follows
 - ESM, browser/IIFE, and TypeScript declaration builds.
 - Unit and real-browser tests using an actual `posthog-js` client.
 
+[0.3.0]: https://github.com/99ways-io/posthog-page-experiments/releases/tag/v0.3.0
 [0.2.0]: https://github.com/99ways-io/posthog-page-experiments/releases/tag/v0.2.0
 [0.1.0]: https://github.com/99ways-io/posthog-page-experiments/releases/tag/v0.1.0
