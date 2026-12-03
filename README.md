@@ -298,7 +298,7 @@ bun run build
 bun run check:package
 ```
 
-Unit tests cover the execution contract. Playwright loads the shipped IIFE bundle in Chromium with an actual `posthog-js` client.
+Unit tests cover the execution contract. Playwright loads the shipped IIFE bundle in Chromium, Firefox and WebKit (Safari's engine) with an actual `posthog-js` client.
 
 See [CONTRIBUTING.md](./CONTRIBUTING.md) for contribution guidance and [SECURITY.md](./SECURITY.md) for private vulnerability reporting.
 
