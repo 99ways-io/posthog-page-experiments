@@ -67,7 +67,9 @@ The default variant must be present in `variants`. An empty `control: []` keeps 
 The minified browser build is available from npm CDNs:
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/@99ways/posthog-page-experiments@0.3.0/dist/posthog-page-experiments.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@99ways/posthog-page-experiments@0.3.0/dist/posthog-page-experiments.min.js"
+  integrity="sha384-niixhQFgoIM4i3+RkNZKh6oTkPZyOEoXwND4Ut0H7CNADtxpFqxVnUjKwmptW6Vs"
+  crossorigin="anonymous"></script>
 <script>
   window.runExperiment('pricing-page-headline', {
     isEligible: () => document.querySelector('.pricing-hero') !== null,
@@ -273,7 +275,7 @@ The package never hides the whole page. `hideUntilReady` hides only the named el
 
 The distributed JavaScript targets modern evergreen browsers and uses standard browser APIs including `Promise`, `URLSearchParams`, and `querySelectorAll`.
 
-There is no runtime dependency on `posthog-js`. Compatibility is structural: the client must expose `__loaded`, `onFeatureFlags()`, and `getFeatureFlag()`. The assignment summary also reads `featureFlags.getFeatureFlagDetails()`, `get_property()`, and `get_distinct_id()` when they exist. CI tests the current release against `posthog-js` 1.433.9 in Chromium.
+There is no runtime dependency on `posthog-js`. Compatibility is structural: the client must expose `__loaded`, `onFeatureFlags()`, and `getFeatureFlag()`. The assignment summary also reads `featureFlags.getFeatureFlagDetails()`, `get_property()`, and `get_distinct_id()` when they exist. CI tests the current release against `posthog-js` 1.433.9 in Chromium, Firefox and WebKit.
 
 The project follows Semantic Versioning. Before `1.0.0`, breaking public-API changes may ship in a minor release; they will be called out in the changelog. The internal experiment class is not part of the public contract.
 
